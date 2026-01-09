@@ -1,3 +1,4 @@
+import 'package:account_book_app/simple_drawer_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:image_picker/image_picker.dart';
@@ -131,6 +132,7 @@ class _HomeScreenState extends State<HomeScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      drawer: SimpleDrawerScreen(),
       appBar: AppBar(
         title: Text('دفتر الحسابات'),
         actions: [
